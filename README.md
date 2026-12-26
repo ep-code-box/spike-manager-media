@@ -1,5 +1,5 @@
-# 스파이크 매니저 블로그 미디어
+# 보관된 미디어 저장소
 
-개발 삽질기: https://ep7oy.tistory.com/81
+최종 저장소는 https://github.com/ep-code-box/volleyball-manager 입니다.
 
-게임 소스나 모델 파일 없이 블로그용 경기 영상만 보관한다. 영상은 PC에서 Android와 같은 세로 배치를 실행한 참고이며 Android 기기 촬영이나 실기 성능 측정이 아니다. 540×960, 30초, 고정 30fps이며 기존 게임 소리를 담았다.
+영상은 최종 저장소의 media/v0.5.4/portrait-gameplay.mp4로 통합했습니다. 이 저장소는 기존 게시글 주소를 보존하기 위해 읽기 전용으로 보관하며 새 파일을 올리지 않습니다.
